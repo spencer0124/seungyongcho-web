@@ -1,0 +1,15 @@
+---
+// Without a 404.html, Cloudflare Pages serves index.html with a 200 for every
+// unknown path, which Google then sees as duplicates of the homepage.
+import PageLayout from "@layouts/PageLayout.astro";
+import Container from "@components/Container.astro";
+---
+
+<PageLayout title="Not Found" description="This page does not exist.">
+  <Container>
+    <div class="animate mt-10 space-y-4">
+      <h1 class="text-3xl font-bold text-black dark:text-white">404</h1>
+      <p>This page does not exist. <a href="/" class="underline">Go home</a>.</p>
+    </div>
+  </Container>
+</PageLayout>
